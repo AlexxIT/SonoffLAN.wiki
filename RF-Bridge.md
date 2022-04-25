@@ -1,4 +1,45 @@
-# RF Bridge Commands and Events
+## Sensor configuration
+
+The PIR sensor sends a signal if it detects motion. The door / window sensor sends a signal when open. You can set the time after which the sensor goes into off state. Default 120 seconds.
+
+If you has door sensor with two states (for open and for closed state) like [this one](https://www.banggood.com/10Pcs-GS-WDS07-Wireless-Door-Magnetic-Strip-433MHz-for-Security-Alarm-Home-System-p-1597356.html?cur_warehouse=CN), you can config `payload_off` as in the example below. Also disable the timeout if you do not need it in this case (with `timeout: 0` option).
+
+You can use any `device_class` that is supported in [Binary Sensor](https://www.home-assistant.io/integrations/binary_sensor/).
+
+**PIR Sensor**
+
+```yaml
+sonoff:
+  rfbridge:
+    PIR Sensor 1:  # sensor name in eWeLink application
+      device_class: motion
+      timeout: 60  # optional (default 120), timeout in seconds for auto turn off
+```
+
+**Single State Sensor**
+
+```yaml
+sonoff:
+  rfbridge:
+    Door Sensor 1:  # sensor name in eWeLink application
+      name: Door Sensor  # optional, you can change sensor name
+      device_class: door  # e.g. door, window
+      timeout: 5
+```
+
+**Dual State Sensor**
+
+```yaml
+sonoff:
+  rfbridge:
+    Button1:  # button name in eWeLink application (open signal)
+      name: Window Sensor  # optional, you can change sensor name
+      device_class: window  # e.g. door, window
+      timeout: 0  # disable auto close timeout
+      payload_off: Button2  # button name in eWeLink application (close signal)
+```
+
+## Commands and Events
 
 Component will create [Remote entity](https://www.home-assistant.io/integrations/remote/) per RF Bridge - `remote.sonoff_1000xxxxxx`.
 
