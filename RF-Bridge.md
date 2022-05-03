@@ -32,11 +32,11 @@ sonoff:
 ```yaml
 sonoff:
   rfbridge:
-    Button1:  # button name in eWeLink application (open signal)
+    Sensor1:  # sensor name in eWeLink application (open signal)
       name: Window Sensor  # optional, you can change sensor name
       device_class: window  # e.g. door, window
       timeout: 0  # disable auto close timeout
-      payload_off: Button2  # button name in eWeLink application (close signal)
+      payload_off: Sensor2  # sensor name in eWeLink application (close signal)
 ```
 
 ## Commands and Events
