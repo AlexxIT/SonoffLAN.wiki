@@ -6,7 +6,7 @@ If you have a problem with this, for example an error "Sharing cannot be done du
 2. Use your username and password `token`
 3. Send token to my email: sonofflan@gmail.com
 
-The token gives you **full access to your account**. Don't share it in public and don't send it if you don't trust me.
+The token gives **full access to your account**. Don't share it in public and don't send it if you don't trust me.
 
 If you create a new token, the old one will stop working. Token works for one month.
 
