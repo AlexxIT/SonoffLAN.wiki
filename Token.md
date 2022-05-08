@@ -10,4 +10,4 @@ The token gives **full access to your account**. Don't share it in public and do
 
 If you create a new token, the old one will stop working. Token works for one month.
 
-To authorize with a token, set up integration with username `token` and paster token to password field.
+To authorize with a token, set up integration with username `token` and paste token to password field.
