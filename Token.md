@@ -1,6 +1,6 @@
 For development purposes, you can share the device on my ewelink account: sonofflan@gmail.com
 
-If you have a problem with this, for example an error "Sharing cannot be done due to device security protection", you can share your account token.
+If you have a problem with this, for example an error "Sharing cannot be done due to device security protection", you can share your account token:
 
 1. Settings > Integrations > Add > **Sonoff**
 2. Use your username and password `token`
